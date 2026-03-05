@@ -1,0 +1,16 @@
+{
+  "name": "x-article-bookmarks",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Export X (Twitter) bookmarked Articles to Markdown",
+  "type": "module",
+  "scripts": {
+    "start": "node src/export.mjs",
+    "test": "node -c src/export.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.58.2",
+    "turndown": "^7.2.0",
+    "yargs": "^17.7.2"
+  }
+}
